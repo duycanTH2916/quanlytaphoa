@@ -1,0 +1,63 @@
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.AssemblyReference.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangky.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangnhap.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.hanghoa.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.main.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.Resources.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.GenerateResource.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.CoreCompileInputs.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe.config
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\bin\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\bin\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\quản lý bán hàng\obj\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe.config
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\bin\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\bin\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.AssemblyReference.cache
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangky.resources
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangnhap.resources
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.hanghoa.resources
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.main.resources
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.Resources.resources
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.GenerateResource.cache
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.CoreCompileInputs.cache
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\quanlybanhang\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.lichsudonhang.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe.config
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.AssemblyReference.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangky.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangnhap.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.hanghoa.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.lichsudonhang.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.main.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.Resources.resources
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.GenerateResource.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.CoreCompileInputs.cache
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe.config
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.pdb
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\bin\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.AssemblyReference.cache
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangky.resources
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.dangnhap.resources
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.hanghoa.resources
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.lichsudonhang.resources
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.main.resources
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản_lý_bán_hàng.Resources.resources
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.GenerateResource.cache
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.vbproj.CoreCompileInputs.cache
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.exe
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.xml
+C:\Users\nguyenthanhnam\Desktop\mấy con hàng\quản lý tạp hóa\quản lý bán hàng\obj\Debug\quản lý bán hàng.pdb
